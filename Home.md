@@ -6,8 +6,20 @@ Live detection of outage events using RIPE Atlas disconnection events. Kafka is 
 ## Architecture Diagram
 ![](https://github.com/InternetHealthReport/disco-kafka/blob/master/misc/discoKafkaArchitecture.png)
 
-## Running everything
-Run the producer for probe information frequently (probeDataProducer.py)
-Run forever eventProducer.py (getting the connect/disconnect events)
-Run src/run.py -t 7
+## Running everything 
+### live
+- Run the producer for probe information frequently (probeDataProducer.py)
+- Run forever eventProducer.py (getting the connect/disconnect events)
+- Run src/run.py -t 7
 
+### with historical data
+- in eventProducer
+    - modify the topic name
+    - use startPeriod
+
+- in eventConsumer
+    - update the topic name
+
+- change topic for probe archive
+
+- start run with corresponding dates
