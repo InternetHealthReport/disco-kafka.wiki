@@ -14,10 +14,8 @@ Live detection of outage events using RIPE Atlas disconnection events. Kafka is 
 
 ### with historical data
 - run eventProducer with a specific topic name and the start/end times
+(don't forget to set a large retention time for old data. By default retention time in eventProducer is one year)
 
-- in eventConsumer
-    - update the topic name
+- change topic for probe archive?
 
-- change topic for probe archive
-
-- start run with corresponding dates
+- start run with corresponding dates and topic
