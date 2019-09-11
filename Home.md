@@ -13,9 +13,7 @@ Live detection of outage events using RIPE Atlas disconnection events. Kafka is 
 - Run src/run.py -t 7
 
 ### with historical data
-- in eventProducer
-    - modify the topic name
-    - use startPeriod
+- run eventProducer with a specific topic name and the start/end times
 
 - in eventConsumer
     - update the topic name
